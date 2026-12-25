@@ -5,8 +5,7 @@
   "type": "module",
   "license": "MIT",
   "bin": {
-    "opencode": "./bin/opencode.cjs",
-    "opencode2": "./bin/opencode2.cjs"
+    "nsos-code": "./bin/opencode.cjs"
   },
   "files": [
     "bin"
@@ -84,7 +83,8 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/anomalyco/opencode.git",
+    "url": "git+https://github.com/Olori24/nsos-code.git",
     "directory": "packages/cli"
-  }
+  },
+  "description": "NSOS Code CLI by NSOS Technology"
 }
